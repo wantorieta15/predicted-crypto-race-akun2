@@ -38,6 +38,8 @@ from datetime import datetime, timezone
 API_BASE = os.environ.get("CT_API_BASE", "https://api.predicted.gg")
 API_KEY = os.environ.get("CT_API_KEY", "")
 COMMIT8 = os.environ.get("RACE_COMMIT8", "00000000")[:8]
+if len(COMMIT8) != 8 or any(c not in "0123456789abcdef" for c in COMMIT8.lower()):
+    raise SystemExit("RACE_COMMIT8 must be exactly 8 hex characters")
 POLL_SECONDS = float(os.environ.get("POLL_SECONDS", "30"))
 
 START_EQUITY = 100_000.0

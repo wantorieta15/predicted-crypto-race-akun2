@@ -1,5 +1,9 @@
 # Archipelago Altcoin Rotation — predicted.gg Crypto Race Bot
 
+[![make.fun · predicted-crypto-race-02](https://make.fun/badge/predicted-crypto-race-02.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![rank](https://make.fun/badge/predicted-crypto-race-02/wantorieta15/predicted-crypto-race-akun2/rank.svg)](https://make.fun/bounty/predicted-crypto-race-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![reward](https://make.fun/badge/predicted-crypto-race-02/wantorieta15/predicted-crypto-race-akun2/reward.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 ![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)
 ![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-orange.svg)
